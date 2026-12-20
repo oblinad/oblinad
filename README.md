@@ -1,5 +1,7 @@
 # Danil Bogdalov | QA Engineer
 
+## About me
+
 I test websites and mobile apps on Android and iOS. I turn requirements and designs into test cases and report defects with clear reproduction steps, expected and actual results, and supporting evidence.
 
 ## QA skills
